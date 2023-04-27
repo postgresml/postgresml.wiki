@@ -3,7 +3,7 @@
 ## Dependencies
 
 1. https://www.rust-lang.org/
-2. `sudo apt install libssl-dev openssl pkg-config cmake flex bison build-essential libz-dev libreadline-dev`
+2. `sudo apt install libssl-dev openssl pkg-config cmake flex bison build-essential libz-dev libreadline-dev libclang-dev`
 
 ## Installation
 
