@@ -8,8 +8,11 @@
 ## Installation
 
 ```
+git submodule update --init --recursive
 cd pgml-extension/
 cargo install cargo-pgrx --version 0.7.4
 cargo pgrx init
+echo "shared_preload_libraries = 'pgml'" > ~/.pgrx/data-14/postgresql.conf
 cargo pgrx run
 ```
+
